@@ -1,0 +1,20 @@
+{
+  "_note": "TEST DATA, NOT REAL. Invented coefficients for adapter checks only.",
+  "intercept": -3.0,
+  "coefficients": {
+    "wind_speed": 0.8,
+    "vpd": 0.5,
+    "line_length_m": 0.6
+  },
+  "means": {
+    "wind_speed": 5.0,
+    "vpd": 1.5,
+    "line_length_m": 2000.0
+  },
+  "scales": {
+    "wind_speed": 3.0,
+    "vpd": 0.8,
+    "line_length_m": 1800.0
+  },
+  "negative_sampling_rate": 0.05
+}

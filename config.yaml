@@ -1,0 +1,27 @@
+# Every assumption lives here with its source and, where relevant, its range.
+# Phase 0 holds only what the setup needs. Later phases add their own sections.
+
+crs:
+  analysis: "EPSG:3310"   # California Albers, meters
+  storage: "EPSG:4326"
+  source: "Project convention"
+
+parity:
+  # Relative tolerances for scripts/check_parity.py.
+  # Find and explain the cause of every difference; do not widen these just to pass.
+  p_ignition:
+    rtol: 1.0e-9
+    source: "Core called with identical inputs; float differences should be ~1e-16"
+  line_length_m:
+    rtol: 1.0e-3
+    source: "0.1%: vector lengths, planar measurement in EPSG:3310 on both sides"
+  slope_mean:
+    rtol: 2.0e-2
+    source: "2%: zonal means; review polygons with few cells"
+
+fixture:
+  note: "TEST DATA, NOT REAL"
+  grid: "tests/fixtures/test_grid_NOT_REAL.gpkg"
+  layer: "test_grid_not_real"
+  model: "tests/fixtures/test_model_NOT_REAL.json"
+  expected: "tests/fixtures/expected_scores_NOT_REAL.csv"

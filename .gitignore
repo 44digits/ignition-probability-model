@@ -1,0 +1,35 @@
+# Data: never commit raw or processed data
+data/raw/
+data/processed/
+
+# Private notes kept outside the repo; this catches a copy dropped inside by mistake
+sdge_projects.md
+
+# Working notes for Claude Code, kept local
+claude/
+
+# Secrets
+.env
+*.env
+
+# Python and tooling
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+
+# GIS scratch output
+*.gdb/
+*.lock
+!uv.lock
+*.aux.xml
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
